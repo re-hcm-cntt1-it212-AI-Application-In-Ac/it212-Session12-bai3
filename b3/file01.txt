@@ -1,0 +1,272 @@
+Dưới đây là bộ Prompt được thiết kế theo đúng yêu cầu của Bài tập 03. Bạn chỉ cần copy từng Prompt vào Antigravity theo thứ tự. Cách làm này sẽ giúp AI sinh code đầy đủ và khi AI sinh thiếu bạn có thể tiếp tục "ép AI" sửa để có File 03.
+
+Prompt 1 - Phân tích SRS và xác định kiến trúc
+Đóng vai Senior Java Backend Developer có hơn 10 năm kinh nghiệm phát triển hệ thống ngân hàng số bằng Spring Boot.
+
+Bối cảnh:
+
+Tài liệu SRS đã được phê duyệt.
+
+Cần xây dựng chức năng:
+
+Đăng ký mở tài khoản ngân hàng cơ bản.
+
+Mô tả chức năng:
+
+Input:
+- fullName
+- phone
+- email
+- citizenId
+
+Output:
+- accountId
+- accountNumber
+- status
+
+Trong đó:
+
+status chỉ có 2 giá trị:
+
+- PENDING
+- ACTIVE
+
+Yêu cầu:
+
+Phân tích chức năng trên theo góc nhìn Backend Developer.
+
+Hãy trả về:
+
+1. Kiến trúc project.
+2. Danh sách package.
+3. Danh sách class cần tạo.
+4. Quan hệ giữa các class.
+5. Luồng xử lý request.
+
+Trình bày bằng Markdown.
+
+Không sinh code ở bước này.
+Prompt 2 - Sinh toàn bộ project Spring Boot
+Đóng vai Senior Java Backend Developer.
+
+Dựa trên phần phân tích ở trên.
+
+Hãy sinh toàn bộ mã nguồn Spring Boot theo chuẩn MVC.
+
+Yêu cầu project gồm đầy đủ:
+
+Entity
+
+DTO
+- AccountRegistrationRequest
+- AccountRegistrationResponse
+
+Repository
+
+Service
+- Interface
+- Implementation
+
+Controller
+
+Validation
+
+Exception (nếu cần)
+
+Package structure
+
+Yêu cầu kỹ thuật:
+
+- Java 21
+- Spring Boot 3
+- Spring Web
+- Spring Validation
+- Spring Data JPA
+- Lombok
+
+Coding Convention:
+
+- Clean Code
+- SOLID
+- Constructor Injection
+- ResponseEntity
+- RESTful API
+
+Toàn bộ class phải có JavaDoc.
+
+Các đoạn xử lý quan trọng phải có comment bằng tiếng Việt.
+
+Không bỏ sót class nào.
+
+Xuất lần lượt từng file trong các code block Java.
+
+Không rút gọn.
+Prompt 3 - Thêm Validation
+Tiếp tục đóng vai Senior Backend Developer.
+
+Hãy cập nhật toàn bộ project vừa sinh.
+
+Bổ sung Validation.
+
+Yêu cầu:
+
+fullName
+
+- @NotBlank
+
+- độ dài từ 5 đến 100 ký tự
+
+phone
+
+- @NotBlank
+
+- đúng số điện thoại Việt Nam
+
+email
+
+- @Email
+
+- @NotBlank
+
+citizenId
+
+- @NotBlank
+
+- đúng 12 chữ số
+
+- sử dụng Custom Validation Annotation
+
+Viết đầy đủ:
+
+Custom Annotation
+
+Validator
+
+Regex
+
+JavaDoc
+
+Comment tiếng Việt.
+
+Không thay đổi nghiệp vụ.
+Prompt 4 - Sinh Architecture Diagram
+Đóng vai Solution Architect.
+
+Dựa trên project vừa tạo.
+
+Sinh sơ đồ kiến trúc hệ thống.
+
+Yêu cầu:
+
+Client
+
+↓
+
+REST Controller
+
+↓
+
+Service
+
+↓
+
+Repository
+
+↓
+
+Database
+
+Trả về:
+
+1. Architecture Diagram bằng Mermaid.
+
+2. Giải thích từng thành phần.
+
+3. Mô tả luồng Request và Response.
+
+Chỉ dùng Markdown.
+Prompt 5 - Rà soát code
+Đóng vai Senior Java Code Reviewer.
+
+Hãy review toàn bộ project vừa sinh.
+
+Kiểm tra:
+
+- Clean Code
+
+- SOLID
+
+- Naming Convention
+
+- REST API Convention
+
+- Validation
+
+- JavaDoc
+
+- Exception Handling
+
+- Null Pointer
+
+- Security
+
+Nếu phát hiện vấn đề.
+
+Hãy sửa toàn bộ.
+
+Sau đó trả về phiên bản hoàn chỉnh.
+
+Không được bỏ sót file.
+Prompt 6 - Ép AI bổ sung tính năng (để chụp màn hình)
+
+Đây là Prompt rất phù hợp để làm File 03, vì giáo viên yêu cầu có ảnh AI sửa code/thêm tính năng.
+
+Tiếp tục dự án ở trên.
+
+Khách hàng thay đổi yêu cầu.
+
+Hãy cập nhật toàn bộ project.
+
+Bổ sung các tính năng sau:
+
+1.
+
+Nếu email đã tồn tại thì trả về HTTP 409.
+
+2.
+
+Nếu citizenId đã tồn tại thì không cho tạo tài khoản.
+
+3.
+
+Sinh accountNumber tự động theo format
+
+ABC + 10 chữ số ngẫu nhiên.
+
+4.
+
+Thêm createdAt.
+
+5.
+
+Thêm updatedAt.
+
+6.
+
+Tự động gán status mặc định là PENDING.
+
+7.
+
+Tạo GlobalExceptionHandler.
+
+8.
+
+Sinh API mẫu để test bằng Postman.
+
+9.
+
+Sinh dữ liệu JSON Request và Response mẫu.
+
+Chỉ trả về các file cần sửa.
+
+Không lặp lại các file không thay đổi.
